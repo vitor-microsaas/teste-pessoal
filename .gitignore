@@ -1,0 +1,17 @@
+.env
+.DS_Store
+**/.DS_Store
+
+# Memória runtime (se usado — normalmente não)
+agentes/*/memory/.dreams/
+
+# Editor
+*.swp
+.vscode/
+.idea/
+
+# node / python
+node_modules/
+__pycache__/
+*.pyc
+.venv/
